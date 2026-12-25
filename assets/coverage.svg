@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="416" viewBox="0 0 1200 416">
+<rect width="1200" height="416" rx="22" fill="#103633"/>
+<g font-family="Arial, sans-serif" fill="#fff9e9">
+<text x="48" y="62" font-size="22" fill="#bcf6c8" font-weight="bold">FAQ REVIEW   /   ONE SEARCH PHRASE</text>
+<text x="48" y="135" font-family="Georgia, serif" font-size="54" font-weight="bold">“tiles per box”</text>
+<g font-size="26">
+<text x="48" y="212">Original</text><text x="436" y="212">First edit</text><text x="825" y="212">Revised answer</text>
+</g>
+<g font-size="36" font-weight="bold" fill="#bcf6c8">
+<text x="48" y="270">1 mention</text><text x="436" y="270" fill="#ffb879">0 mentions</text><text x="825" y="270">1 mention</text>
+</g>
+<path d="M290 243h72l-12 -12m12 12l-12 12M680 243h72l-12 -12m12 12l-12 12" stroke="#fff9e9" stroke-width="3" fill="none"/>
+<rect x="44" y="313" width="1112" height="70" rx="14" fill="#fff9e9"/>
+<text x="69" y="358" fill="#103633" font-size="30">“Check the label for <tspan font-weight="bold">tiles per box</tspan>.”</text>
+</g></svg>

@@ -1,0 +1,12 @@
+{
+  "url": "https://example.org/tiles/",
+  "title": "Tile calculator for kitchen floors",
+  "description": "Work out how many boxes to buy.",
+  "canonical": "https://example.org/tiles/",
+  "headings": ["Tile calculator", "How many boxes do I need?"],
+  "links": ["/floor-area/"],
+  "metadata": {"robots": "index,follow", "og:title": "Tile calculator"},
+  "keywords": ["tile calculator", "boxes of tiles"],
+  "body": "In order to determine how many boxes of tiles to purchase, use the tile calculator.",
+  "faq": "To calculate tiles per box, check the label. If you need 25 tiles and each box holds 12, buy three boxes."
+}

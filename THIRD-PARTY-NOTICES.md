@@ -1,8 +1,8 @@
 # Sources and licenses
 
-Human SEO Writer's own instructions, scripts, examples and illustrations are covered by the root license. Each upstream file retains its own terms. Both diagrams were drawn for this project. No upstream author endorses this bundle.
+Human SEO Writer's own instructions, scripts, examples and illustrations are covered by the root license. Each upstream file retains its own terms. The diagrams were drawn for this project. No upstream author endorses this bundle.
 
-The original skill documents are stored byte for byte under the name `original.md` so editors discover a single entry point. The table links to the pinned upstream documents. [sources.json](sources.json) records each source path, revision and SHA-256 digest. A digest checks consistency with the packaged list. To check provenance independently, compare the files against the indicated Git commits.
+SEO Keyword Preservation is an original local skill under the root MIT license. Its manifest entry records a local path and digest. The ten upstream skill documents are stored byte for byte under the name `original.md` so editors discover a single entry point. The table links to the pinned upstream documents. [sources.json](sources.json) records each source path, revision and SHA-256 digest. A digest checks consistency with the packaged list. To check provenance independently, compare the files against the indicated Git commits.
 
 | Skill | Project | License |
 |---|---|---|

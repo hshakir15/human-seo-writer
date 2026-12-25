@@ -1,4 +1,4 @@
-![Human SEO Writer 2.1. Turn rough notes into an English draft with sources.](assets/masthead.svg)
+![Human SEO Writer 2.2. Turn rough notes into an English draft with sources.](assets/masthead.svg)
 
 # Human SEO Writer
 
@@ -10,22 +10,39 @@ Human SEO Writer helps your writing agent catch details like this. Give it rough
 
 ![A manual limits exports to Pro accounts. Check the original terms, spot the missing condition and write “Exports require Pro.”](assets/evidence.svg)
 
+## Keep the search terms your readers use
+
+Suppose someone finds your page by searching for “tiles per box.” A shorter FAQ might lose those words while keeping the arithmetic right. The new keyword check compares the two versions before you approve an edit.
+
+![Example comparison. The draft dropped tiles per box from the FAQ. The revised answer puts it back once.](assets/coverage.svg)
+
+Try this with a page you already have.
+
+```text
+Use Human SEO Writer to edit this FAQ in chat. Keep the existing
+title, headings, links and metadata. Compare the original and draft
+against my keyword list. Show me any lost phrases or awkward repeats.
+```
+
+[Run the example and import a Search Console CSV](KEYWORDS.md). Keep your real exports private.
+
 ## How it works
 
-One folder contains ten original skills. Each full draft goes through all ten. A quick edit or audit uses a shorter route. Both evidence checks stay in every route.
+One folder contains eleven skills. Each full draft goes through all eleven. A quick edit or audit uses a shorter route. Keyword preservation and both evidence checks stay in every route.
 
 | Step | Skill | Question it helps answer |
 | --- | --- | --- |
-| 1 | [Content Strategy](originals/content-strategy/original.md) | What does the reader still need to know? |
-| 2 | [Claude SEO Content Brief](originals/seo-content-brief/original.md) | Where should the answer go? |
-| 3 | [Content Research Writer](originals/content-research-writer/original.md) | Which facts and examples do we have? |
-| 4 | [Source Verification](originals/source-verification/original.md) | Who made the claim first? Are the other sources independent? |
-| 5 | [Citation Check](originals/citation-check-skill/original.md) | Does the passage support these exact words and numbers? |
-| 6 | [Copywriting](originals/copywriting/original.md) | Can the reader act on the answer? |
-| 7 | [Humanizer](originals/humanizer/original.md) | Does this sound like the writer? |
-| 8 | [Copy Editing](originals/copy-editing/original.md) | Did we lose an exception when we shortened it? |
-| 9 | [Claude SEO Content](originals/seo-content/original.md) | Is the page useful and clear about its limits? |
-| 10 | [Superpowers Verification](originals/verification-before-completion/original.md) | What did we actually check? |
+| 1 | [SEO Keyword Preservation](originals/keyword-preservation/original.md) | Which phrases and page details must survive the edit? |
+| 2 | [Content Strategy](originals/content-strategy/original.md) | What does the reader still need to know? |
+| 3 | [Claude SEO Content Brief](originals/seo-content-brief/original.md) | Where should the answer go? |
+| 4 | [Content Research Writer](originals/content-research-writer/original.md) | Which facts and examples do we have? |
+| 5 | [Source Verification](originals/source-verification/original.md) | Who made the claim first? Are the other sources independent? |
+| 6 | [Citation Check](originals/citation-check-skill/original.md) | Does the passage support these exact words and numbers? |
+| 7 | [Copywriting](originals/copywriting/original.md) | Can the reader act on the answer? |
+| 8 | [Humanizer](originals/humanizer/original.md) | Does this sound like the writer? |
+| 9 | [Copy Editing](originals/copy-editing/original.md) | Did we lose an exception when we shortened it? |
+| 10 | [Claude SEO Content](originals/seo-content/original.md) | Is the page useful and clear about its limits? |
+| 11 | [Superpowers Verification](originals/verification-before-completion/original.md) | What did we actually check? |
 
 Your agent reads the original instructions as it works. This package includes two Claude SEO skills. Full plugins, external commands and paid services are outside the bundle. See [credits and licenses](THIRD-PARTY-NOTICES.md) for the exact upstream versions.
 
@@ -40,7 +57,7 @@ Your agent reads the original instructions as it works. This package includes tw
 | [Antigravity](https://antigravity.google/docs/skills/) | `.agents/skills/human-seo-writer/` |
 | Other editors with local file access | Ask the agent to open the extracted `SKILL.md` and follow its linked instructions. |
 
-Start a fresh chat. Ask your agent to show the version and the paths it can read. Look for version 2.1.0. If it finds an older copy, check the project folder and your global skills directory.
+Start a fresh chat. Ask your agent to show the version and the paths it can read. Look for version 2.2.0. If it finds an older copy, check the project folder and your global skills directory.
 
 Paste this into your agent.
 

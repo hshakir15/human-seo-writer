@@ -1,9 +1,9 @@
 ---
 name: human-seo-writer
-description: Draft, edit or audit web content from rough notes, a URL or product code. Use for articles, landing pages, ecommerce, calculators, docs and FAQs. Checks examples, search intent, sources and natural language. Accepts multilingual briefs and writes in English by default.
+description: Draft, edit or audit web content from rough notes, a URL or product code. Use for articles, landing pages, ecommerce, calculators, docs and FAQs. Preserves SEO keywords and compares revised pages with optional per-page CSV data. Checks examples, search intent, sources and natural language. Accepts multilingual briefs and writes in English by default.
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
 ---
 
 # Human SEO Writer
@@ -23,23 +23,26 @@ Infer the job from the request. If all you have is a URL, start with a short aud
 
 Use the table below. Each selected step requires opening its original file and applying its relevant editorial method to the work in progress. A path list or checksum alone never counts as running a step. Resolve paths from this folder. Read long files in sections. Keep a short record of the result passed to the next step.
 
-- Draft or full review with a draft requested — all ten.
-- Ideas — 1, 2, 3, 4, 5, 10.
-- Edit — 3, 4, 5, 7, 8, 9, 10.
-- Audit — 1, 3, 4, 5, 9, 10. A request for all ten in audit mode means critique only, including the drafting and editing steps.
+- Draft or full review with a draft requested — all eleven.
+- Ideas — 1, 2, 3, 4, 5, 6, 11.
+- Edit — 1, 4, 5, 6, 8, 9, 10, 11.
+- Audit — 1, 2, 4, 5, 6, 10, 11. A request for all eleven in audit mode means critique only, including the drafting and editing steps.
 
 | Step | Read | What to carry forward |
 |---|---|---|
-| 1 | [Content Strategy](originals/content-strategy/original.md) | Reader, unanswered question and any competing page. |
-| 2 | [Claude SEO Content Brief](originals/seo-content-brief/original.md) | Choose new or improve mode. Use the adjacent page-type template. Identify the answer, supporting example and what to keep. |
-| 3 | [Content Research Writer](originals/content-research-writer/original.md) | Outline and evidence for each factual statement. Ask for missing product details. |
-| 4 | [Source Verification](originals/source-verification/original.md) | Trace each claim to its earliest available evidence. Read the relevant adjacent reference. Record who supplied it, the applicable date, independence, conflicts and limits in chat. |
-| 5 | [Citation Check](originals/citation-check-skill/original.md) | Compare each claim with the actual passage. Check figures, units, dates, exclusions and scope. Hold missing, misleading or contradicted statements. |
-| 6 | [Copywriting](originals/copywriting/original.md) | Write a direct answer using only supported details. Use a call to action only when useful. |
-| 7 | [Humanizer](originals/humanizer/original.md) | Remove stock phrasing. Protect the writer's meaning, tone and real examples. |
-| 8 | [Copy Editing](originals/copy-editing/original.md) | Select the editing mode and use its checklist. Compare the result with the verified evidence, including any new claims. |
-| 9 | [Claude SEO Content](originals/seo-content/original.md) | Check who, how and why, page usefulness, trust and relevant internal links. Identify omissions and claims needing expert review. |
-| 10 | [Superpowers Verification Before Completion](originals/verification-before-completion/original.md) | Recheck the final wording, examples, quotes and unchanged elements. Cite current evidence for any test result. Report anything skipped. |
+| 1 | [SEO Keyword Preservation](originals/keyword-preservation/original.md) | Which phrases and page details must survive the edit? |
+| 2 | [Content Strategy](originals/content-strategy/original.md) | Reader, unanswered question and any competing page. |
+| 3 | [Claude SEO Content Brief](originals/seo-content-brief/original.md) | Choose new or improve mode. Use the adjacent page-type template. Identify the answer, supporting example and what to keep. |
+| 4 | [Content Research Writer](originals/content-research-writer/original.md) | Outline and evidence for each factual statement. Ask for missing product details. |
+| 5 | [Source Verification](originals/source-verification/original.md) | Trace each claim to its earliest available evidence. Read the relevant adjacent reference. Record who supplied it, the applicable date, independence, conflicts and limits in chat. |
+| 6 | [Citation Check](originals/citation-check-skill/original.md) | Compare each claim with the actual passage. Check figures, units, dates, exclusions and scope. Hold missing, misleading or contradicted statements. |
+| 7 | [Copywriting](originals/copywriting/original.md) | Write a direct answer using only supported details. Use a call to action only when useful. |
+| 8 | [Humanizer](originals/humanizer/original.md) | Remove stock phrasing. Protect the writer's meaning, tone and real examples. |
+| 9 | [Copy Editing](originals/copy-editing/original.md) | Select the editing mode and use its checklist. Compare the result with the verified evidence, including any new claims. |
+| 10 | [Claude SEO Content](originals/seo-content/original.md) | Check who, how and why, page usefulness, trust and relevant internal links. Identify omissions and claims needing expert review. |
+| 11 | [Superpowers Verification Before Completion](originals/verification-before-completion/original.md) | Recheck the final wording, examples, quotes and unchanged elements. Cite current evidence for any test result. Report anything skipped. |
+
+Before step 11, repeat step 1 on the final draft. Follow [the comparison guide](KEYWORDS.md). Report protected terms by section, count changes, metadata and link differences and any suspected stuffing. Hold unresolved losses for approval. If the original or metadata is missing, identify what could not be checked. Keep drafts in chat. Never interpret a clean comparison as approval to publish.
 
 ### How to handle evidence
 

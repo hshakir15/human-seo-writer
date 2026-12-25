@@ -9,7 +9,7 @@ from scripts.review import review
 
 class Bundle(unittest.TestCase):
     def test_originals(self):
-        self.assertEqual(len(load()), 10)
+        self.assertEqual(len(load()), 11)
         for name, body in load().items():
             self.assertIn("name: " + name, body)
             self.assertTrue(body.startswith("---\n"))
@@ -18,7 +18,7 @@ class Bundle(unittest.TestCase):
         top = (ROOT / "SKILL.md").read_text(encoding="utf8")
         for name in STAGES:
             self.assertIn(f"originals/{name}/original.md", top)
-        self.assertEqual(list(ROUTES["full"]), list(range(10)))
+        self.assertEqual(list(ROUTES["full"]), list(range(11)))
 
     def test_tamper(self):
         with TemporaryDirectory() as folder:

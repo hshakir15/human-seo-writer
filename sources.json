@@ -246,5 +246,14 @@
         "12099e19e4020ca86fcab1203354fef38a03895f8af60b60765fb91e0bca4303"
       ]
     }
+  },
+  "keyword-preservation": {
+    "origin": "local",
+    "files": {
+      "original.md": [
+        "originals/keyword-preservation/original.md",
+        "7a36dbe027083f753ca7e7f5145ea796a45161ac6bfea520804db28fd91fcde6"
+      ]
+    }
   }
 }

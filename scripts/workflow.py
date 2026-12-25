@@ -6,6 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = {
+    "keyword-preservation": "Record page terms and locked fields. Compare again before final verification.",
     "content-strategy": "Choose a reader question. Check for overlap with existing pages.",
     "seo-content-brief": "Plan a short answer and supporting example. Keep search guesses explicit.",
     "content-research-writer": "Collect original evidence and an outline. Keep quotes traceable.",
@@ -17,8 +18,8 @@ STAGES = {
     "seo-content": "Check whether the reader can act and whether expertise and limits are clear.",
     "verification-before-completion": "Require fresh evidence for every reported check. Mark skipped checks.",
 }
-ROUTES = {"full": range(10), "ideas": (0,1,2,3,4,9), "edit": (2,3,4,6,7,8,9),
-          "audit": (0,2,3,4,8,9), "draft": range(10)}
+ROUTES = {"full": range(11), "ideas": (0,1,2,3,4,5,10), "edit": (0,3,4,5,7,8,9,10),
+          "audit": (0,1,3,4,5,9,10), "draft": range(11)}
 
 
 def load(root=ROOT):
@@ -54,9 +55,11 @@ def main():
     if args.read:
         print(originals[args.read])
         return
-    print("Ten original skill files and their locked references match. Editorial work is pending.")
+    print("Eleven skill files and their locked references match. Editorial work is pending.")
     for i in ROUTES[args.mode]:
         name = list(STAGES)[i]
+        if name == "verification-before-completion" and args.mode in ("full", "edit", "draft"):
+            print("Recheck step 1 against the final copy. Hold any unresolved losses.")
         print(f"{i+1}. originals/{name}/original.md  {STAGES[name]}")
 
 
