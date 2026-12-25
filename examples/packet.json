@@ -1,0 +1,50 @@
+{
+  "observed_features": [
+    "letter grade"
+  ],
+  "nearby": [
+    "You can save a copy of this invoice as a PDF."
+  ],
+  "claims": [
+    {
+      "text": "Two quarts cover 192 square feet.",
+      "url": "https://example.org/fictional-paint",
+      "quote": "350 square feet per gallon",
+      "excerpt": "Estimated coverage is 350 square feet per gallon.",
+      "support": "disputed",
+      "math": [
+        "0.5",
+        "*",
+        "350",
+        "192"
+      ]
+    },
+    {
+      "text": "Enter a percentage.",
+      "feature": "percentage"
+    },
+    {
+      "text": "You can download this invoice as a PDF file."
+    },
+    {
+      "text": "Our software saves every team five hours per week."
+    },
+    {
+      "text": "The fictional council reported a 32% drop.",
+      "quote": "32%",
+      "excerpt": "No data available."
+    },
+    {
+      "text": "You can export files.",
+      "url": "https://example.org/fictional-plans",
+      "excerpt": "Only Pro accounts can export files.",
+      "quote": "export files",
+      "provenance": "checked",
+      "citation": "misleading",
+      "support": "disputed",
+      "required_terms": [
+        "Pro"
+      ]
+    }
+  ]
+}

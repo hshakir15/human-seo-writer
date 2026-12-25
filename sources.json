@@ -1,0 +1,250 @@
+{
+  "verification-before-completion": {
+    "repo": "obra/superpowers",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+      ],
+      "original.md": [
+        "skills/verification-before-completion/SKILL.md",
+        "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+      ]
+    }
+  },
+  "content-strategy": {
+    "repo": "coreyhaines31/marketingskills",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+      ],
+      "original.md": [
+        "skills/content-strategy/SKILL.md",
+        "475d3c462eaa7475cba34da991f0ecd4596abb2502309c385cd5fd5deb3ba0c9"
+      ],
+      "references/content-distribution.md": [
+        "skills/content-strategy/references/content-distribution.md",
+        "1861a1aab0627ab29c279000879a9889242da1ba85e677acdc759c66a6241778"
+      ],
+      "references/headless-cms.md": [
+        "skills/content-strategy/references/headless-cms.md",
+        "1950496e9255362904bf734eb4e9b559af913856e4f914ec7e09e1f006003c09"
+      ]
+    }
+  },
+  "copy-editing": {
+    "repo": "coreyhaines31/marketingskills",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+      ],
+      "original.md": [
+        "skills/copy-editing/SKILL.md",
+        "253b06371fc4d910c9aded8cece9289543cb1819840a346fb4a7ac56f6b814ee"
+      ],
+      "references/checklist.md": [
+        "skills/copy-editing/references/checklist.md",
+        "4cf94c922286223681fc53721fcc65ae7299f1e36e797e7397d369d674580c60"
+      ],
+      "references/content-refresh.md": [
+        "skills/copy-editing/references/content-refresh.md",
+        "ba73cdf278fe6b552eee27eb1452494f11f9d17ef67d720657e0982f76fb961b"
+      ],
+      "references/plain-english-alternatives.md": [
+        "skills/copy-editing/references/plain-english-alternatives.md",
+        "df4f820d4c63ae8a517c64a243c101658352cd07d002355bf3c97de0a00f3775"
+      ]
+    }
+  },
+  "copywriting": {
+    "repo": "coreyhaines31/marketingskills",
+    "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+      ],
+      "original.md": [
+        "skills/copywriting/SKILL.md",
+        "209ca5af0bd4ee9564167ceb2d7e30f7a04da9da5a95c6f533a664469475a3c1"
+      ],
+      "references/ai-tells.md": [
+        "skills/copywriting/references/ai-tells.md",
+        "42b841f27084ffcb6bcb770e4a2d5efd614fe7987842725404d10fcbbceea903"
+      ],
+      "references/copy-frameworks.md": [
+        "skills/copywriting/references/copy-frameworks.md",
+        "d5c15516c71cbd0cd5e5adc0d0ebb64b78b1b425281c3c7a1f08bbb4af54a6bf"
+      ],
+      "references/natural-transitions.md": [
+        "skills/copywriting/references/natural-transitions.md",
+        "9bd61b0de5be2c4de4ce130c68236b4f290b12737823827a458bb2b4c8584683"
+      ]
+    }
+  },
+  "seo-content": {
+    "repo": "AgriciDaniel/claude-seo",
+    "commit": "63e1a5905c709e2149f0143d6c29b67892baa140",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "a42b3b0253cecea9af810c5207a67b0be8c9a0cfbf52b9302c3d26b063e7a86b"
+      ],
+      "LICENSE.txt": [
+        "skills/seo-content/LICENSE.txt",
+        "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e"
+      ],
+      "original.md": [
+        "skills/seo-content/SKILL.md",
+        "2631c9aac19cb6bdd4c22a649ff492747f623e7b2d0295217fbc29aed1e9af23"
+      ],
+      "skills/seo-geo/references/google-ai-optimization-guide.md": [
+        "skills/seo-geo/references/google-ai-optimization-guide.md",
+        "587dfbe3a298b625341883cffe389441f6acff61fb4e12be7586c7e1cf455348"
+      ],
+      "skills/seo/references/eeat-framework.md": [
+        "skills/seo/references/eeat-framework.md",
+        "7d1f45cc9f42e9208c936af9e0d57dbdf29e52e733b5a8bed6eb65fa19475972"
+      ],
+      "skills/seo/references/eeat-scoring-guide.md": [
+        "skills/seo/references/eeat-scoring-guide.md",
+        "da90342f0c97af529345d7824147c0a19c1a20de57d1470150c8838f5c445228"
+      ],
+      "skills/seo/references/quality-gates.md": [
+        "skills/seo/references/quality-gates.md",
+        "e678bd245ab620b61e467cc25dff92ef9cee0e01f40caa832776cae46b6468e0"
+      ]
+    }
+  },
+  "seo-content-brief": {
+    "repo": "AgriciDaniel/claude-seo",
+    "commit": "63e1a5905c709e2149f0143d6c29b67892baa140",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "a42b3b0253cecea9af810c5207a67b0be8c9a0cfbf52b9302c3d26b063e7a86b"
+      ],
+      "LICENSE.txt": [
+        "skills/seo-content-brief/LICENSE.txt",
+        "25bc881ab74d06a365261e004f44c445a78a5241ee322cdeeb4ba7d7669be9b1"
+      ],
+      "original.md": [
+        "skills/seo-content-brief/SKILL.md",
+        "8640dd1f89da82c9bb481ef78bc330b1b1df2a501b25481143a46d1ad475d51e"
+      ],
+      "references/excluded-domains.md": [
+        "skills/seo-content-brief/references/excluded-domains.md",
+        "17b3fb0c9f0cd979c949d54a3e88eb7b39b5d3514baaaa0560022b16c3ed32b8"
+      ],
+      "references/keyword-density.md": [
+        "skills/seo-content-brief/references/keyword-density.md",
+        "965607f9e79bb472d789485e312faa694a4ab12bd5506af9a073e00e3e84578d"
+      ],
+      "references/page-type-templates.md": [
+        "skills/seo-content-brief/references/page-type-templates.md",
+        "ac638c16ee6ef871d07d8d8172e23a491e11e5e9734f5a5f9ac070631156fd6d"
+      ]
+    }
+  },
+  "humanizer": {
+    "repo": "blader/humanizer",
+    "commit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96"
+      ],
+      "original.md": [
+        "SKILL.md",
+        "c9eeeb780531b412312b4649be974920306daa8676568e1be7ba7fddf33cb5d5"
+      ]
+    }
+  },
+  "content-research-writer": {
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "commit": "be2a406907dbc61b73e6827ded415c96139d13a2",
+    "files": {
+      "license-source.md": [
+        "README.md",
+        "e693f2701840f26fb04c3058d55215f2c6575fff7f1c197ada5b64e2f7ee0c12"
+      ],
+      "original.md": [
+        "content-research-writer/SKILL.md",
+        "27eb5c1a0a88a9c1c64f6fcd9c28782e6a6e70d5da43233c4e99ade946f74825"
+      ]
+    }
+  },
+  "source-verification": {
+    "commit": "a3571988d7be4e9d70e677006e313e72fe4e8328",
+    "repo": "jamditis/claude-skills-journalism",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "7e0b7a2e990589d3227c08bd999967639fb3514167fc7272bf75641ea2b04a69"
+      ],
+      "original.md": [
+        "journalism-core/skills/source-verification/SKILL.md",
+        "1088b5d143cf8543b937a6df5e78b7af2098cdccecef5ee1d38e619560cc2ea8"
+      ],
+      "references/documents.md": [
+        "journalism-core/skills/source-verification/references/documents.md",
+        "858685d764f0434cd7a7d0a59f6da216575a2ebe9c1fdc4eb10084285b42eae0"
+      ],
+      "references/images.md": [
+        "journalism-core/skills/source-verification/references/images.md",
+        "dcb215a4b432ac5477dfa2e61a7107cfc310d6f2c33c78671f2686a70f90e01b"
+      ],
+      "references/interviews.md": [
+        "journalism-core/skills/source-verification/references/interviews.md",
+        "bd50b7776e77f2ab869f92daa6ffbf66301fdb9f67652d32de1ed0dbc30af073"
+      ],
+      "references/resources.md": [
+        "journalism-core/skills/source-verification/references/resources.md",
+        "7564b11219d4cf14356bb4307a3db394131e74fd613dd0606aeba65694772930"
+      ],
+      "references/social-accounts.md": [
+        "journalism-core/skills/source-verification/references/social-accounts.md",
+        "9cd09352eddc5cf39ea6b1396ef61d033b3b6667906c67433cdb764b74f5ddbc"
+      ],
+      "references/source-credibility.md": [
+        "journalism-core/skills/source-verification/references/source-credibility.md",
+        "b08fbbfda3646fc96178c26c0c82caf33199de12c4c9d6d4f78b25dc1bea6c0d"
+      ],
+      "references/synthetic-media.md": [
+        "journalism-core/skills/source-verification/references/synthetic-media.md",
+        "363ed5bb5cae599cc5460323b10dd67de1b4151514afcb0c3f992c0fee1cac82"
+      ],
+      "references/verification-trail-and-archiving.md": [
+        "journalism-core/skills/source-verification/references/verification-trail-and-archiving.md",
+        "45db2c50aa2dc7cfa8c9f4f6ba16390e5c9612887d53660169c12a826722d43c"
+      ],
+      "references/video.md": [
+        "journalism-core/skills/source-verification/references/video.md",
+        "946f7af5cae0567e3116fcc01346ea9610466907e482854175c4e3f9b2885646"
+      ]
+    }
+  },
+  "citation-check-skill": {
+    "commit": "b9deb7077099f56b05c9b6ecea744c2ca0a6d324",
+    "repo": "serenakeyitan/citation-check-skill",
+    "files": {
+      "LICENSE": [
+        "LICENSE",
+        "6dd77f61412c85041db6fcd1a89d99a318bc48eccce3ffbb878565f51f615036"
+      ],
+      "original.md": [
+        "SKILL.md",
+        "2a4506f4eecc00891aa4888d9d331d52c4999931b4ead977df1126cabece9804"
+      ],
+      "references/citation_schema.json": [
+        "references/citation_schema.json",
+        "12099e19e4020ca86fcab1203354fef38a03895f8af60b60765fb91e0bca4303"
+      ]
+    }
+  }
+}
