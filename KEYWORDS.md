@@ -2,6 +2,8 @@
 
 A page can keep its title and lose the question that brought someone there. Compare the body and FAQ separately. Take the results to an editor before publishing.
 
+For an approved CSV with A, B and C rows, use [the batch comparison](PLAN.md). A list of individual phrase checks cannot validate a whole plan.
+
 ## Try the example
 
 Run from the skill folder with Python 3.9 or newer. On Windows you can use `py -3` in place of `python3`.

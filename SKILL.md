@@ -3,7 +3,7 @@ name: human-seo-writer
 description: Draft, edit or audit web content from rough notes, a URL or product code. Use for articles, landing pages, ecommerce, calculators, docs and FAQs. Preserves SEO keywords and compares revised pages with optional per-page CSV data. Checks examples, search intent, sources and natural language. Accepts multilingual briefs and writes in English by default.
 license: MIT
 metadata:
-  version: "2.3.0"
+  version: "2.4.0"
 ---
 
 # Human SEO Writer
@@ -41,6 +41,12 @@ Use the table below. Each selected step requires opening its original file and a
 | 9 | [Copy Editing](originals/copy-editing/original.md) | Select the editing mode and use its checklist. Compare the result with the verified evidence, including any new claims. |
 | 10 | [Claude SEO Content](originals/seo-content/original.md) | Check who, how and why, page usefulness, trust and relevant internal links. Identify omissions and claims needing expert review. |
 | 11 | [Superpowers Verification Before Completion](originals/verification-before-completion/original.md) | Recheck the final wording, examples, quotes and unchanged elements. Cite current evidence for any test result. Report anything skipped. |
+
+### Approved CSV plans
+
+When a protection plan is supplied, use [the batch checker](PLAN.md) as the final check. Read the plan before drafting. Keep its bytes, row order, URLs, complete phrases, sections and case policies fixed. Run scripts/plan.py against all three snapshot folders and the approved plan digest. Never substitute shorter words, omit rows or treat a manual --require list as a completed plan. If the check cannot run, mark the batch unchecked. Hold changes for review when a target is awkward, unsupported or in the wrong section.
+
+For a rewrite trial, identify the requested guide URLs with --require-edit. Improve a real passage or worked example and compare it line by line. Explain what the revision helps a reader do. Do not count unchanged guides as rewrites. Review opening patterns across pages and lead with a distinct reader question or practical result where useful. Inspect the evidence for each A and B row. Never infer meaning from a passing phrase check or treat the presence of an evidence record as proof.
 
 ### Protect wording through every rewrite
 

@@ -1,4 +1,4 @@
-![Human SEO Writer 2.2. Turn rough notes into an English draft with sources.](assets/masthead.svg)
+![Human SEO Writer 2.4. Turn rough notes into an English draft with sources.](assets/masthead.svg)
 
 # Human SEO Writer
 
@@ -9,6 +9,10 @@ That one missing word could cost someone an afternoon.
 Human SEO Writer helps your writing agent catch details like this. Give it rough notes in any language, a page or a piece of product code. It drafts in plain English and shows which claims still need checking. You can request another language for the final copy. Review notes stay in English.
 
 ![A manual limits exports to Pro accounts. Check the original terms, spot the missing condition and write “Exports require Pro.”](assets/evidence.svg)
+
+## Check a whole batch with version 2.4.0
+
+[Use an approved CSV plan](PLAN.md) to keep exact phrases in their assigned sections, flag repeated introductions and compare the final text with both earlier drafts. The checker asks for evidence of each intended answer. An editor still needs to judge that evidence.
 
 ## Keep the search terms your readers use
 
