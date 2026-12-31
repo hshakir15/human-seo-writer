@@ -82,3 +82,36 @@ class KeywordTests(unittest.TestCase):
             self.assertEqual(p.returncode,code,p.stderr)
             self.assertIn("coverage",json.loads(p.stdout))
         self.assertEqual(original,(EX/'before.json').read_bytes())
+
+    def test_new_phrase_lock(self):
+        lock = [('body', 'keyword intention')]
+        for replacement in ('search intent', 'keyword intentions', 'Keyword intention',
+                            'keyword-intention', 'keyword\nintention'):
+            draft = dict(self.after, body=self.after['body'] + ' ' + replacement,
+                         faq=self.after['faq'] + ' keyword intention')
+            self.assertEqual(compare(self.before, draft, required=lock)['status'], 'hold')
+        draft = dict(self.after, body=self.after['body'] + ' Check keyword intention.')
+        result = compare(self.before, draft, required=lock)
+        self.assertFalse(result['issues'])
+        self.assertEqual(result['required_exact'][0]['after'], 1)
+
+    def test_lock_cli(self):
+        cmd = [sys.executable, '-B', ROOT/'scripts/keywords.py', EX/'before.json',
+               EX/'after.json', '--require', 'faq', 'tiles per box']
+        for extra, code in [([], 0), (['--require', 'body', 'keyword intention'], 1),
+                            (['--require', 'invalid', 'x'], 2)]:
+            self.assertEqual(subprocess.run(cmd + extra, capture_output=True).returncode, code)
+
+    def test_audit_csv_scope(self):
+        with tempfile.TemporaryDirectory() as folder:
+            f = Path(folder) / 'audit.csv'
+            for header in ['Assigned destination URL', 'Final primary destination',
+                           'Primary destination', 'Recommended destination']:
+                f.write_text(f'Original keyword,{header},Supporting guide URL,Original assigned URL\n'
+                             'keep me,/a/,/b/,/c/\nother,/a/#mode,/a/,/a/', encoding='utf8')
+                self.assertEqual(list(imports(f, '/a/')), [('keep me', 'keyword')])
+                with self.assertRaises(ValueError):
+                    list(imports(f, '/b/'))
+            f.write_text('Keyword,URL,Primary destination\nx,/a/,/b/', encoding='utf8')
+            with self.assertRaises(ValueError):
+                list(imports(f, '/a/'))

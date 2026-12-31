@@ -10,7 +10,12 @@ import unicodedata
 
 LOCKED = ("url", "title", "description", "canonical", "headings", "links", "metadata")
 SECTIONS = ("body", "faq")
+PAGE_HEADERS = {
+    "page", "url", "top pages", "landing page", "assigned destination url",
+    "final primary destination", "primary destination", "recommended destination",
+}
 COLUMNS = {
+    "original keyword": "keyword",
     "query": "query", "top queries": "query", "queries": "query",
     "keyword": "keyword", "primary keyword": "primary",
     "secondary keyword": "secondary", "long-tail keyword": "long-tail",
@@ -30,7 +35,7 @@ def imports(path, url, single_page=False):
     with Path(path).open(encoding="utf-8-sig", newline="") as stream:
         reader = csv.reader(stream, strict=True)
         header = [s.strip().casefold() for s in next(reader, [])]
-        pages = [i for i, col in enumerate(header) if col in ("page", "url", "top pages", "landing page")]
+        pages = [i for i, col in enumerate(header) if col in PAGE_HEADERS]
         fields = [(i, COLUMNS[c]) for i, c in enumerate(header) if c in COLUMNS]
         if not fields or len(pages) > 1:
             raise ValueError("Expected keyword or query columns and at most one page column")
@@ -78,7 +83,13 @@ def candidates(page):
     return [pair for pair, n in counts.most_common(8) if n >= 2]
 
 
-def compare(before, after, extra=()):
+def exact_count(text, target):
+    # Preserve punctuation and case, including technical names and units.
+    pattern = re.compile(r"(?<!\w)" + re.escape(target) + r"(?!\w)")
+    return sum(len(pattern.findall(line)) for line in text.splitlines())
+
+
+def compare(before, after, extra=(), required=()):
     old, new = snapshot(before), snapshot(after)
     changes = [k for k in LOCKED if before.get(k) != after.get(k)]
     targets = {}
@@ -91,6 +102,12 @@ def compare(before, after, extra=()):
             roles.append(role)
     for word, role in extra:
         add(word, role)
+    locks = {}
+    for section, target in required:
+        if section not in SECTIONS or not isinstance(target, str) or not target.strip() or len(target.splitlines()) != 1 or target != target.strip():
+            raise ValueError("Supply a non-empty single-line phrase for body or faq")
+        add(target, "required exact")
+        locks[section, target] = None
     words = before.get("keywords", [])
     if not isinstance(words, list):
         raise ValueError("keywords must be a list")
@@ -103,6 +120,13 @@ def compare(before, after, extra=()):
     for word in suggestions:
         add(word, "repeated pair")
     issues = []
+    exact = []
+    for section, target in locks:
+        previous = exact_count(before[section], target)
+        current = exact_count(after[section], target)
+        exact.append(dict(section=section, phrase=target, before=previous, after=current))
+        if not current:
+            issues.append(f"Required exact phrase missing from {section}: {target}")
     rows = []
     if not any(any(r not in ("heading or title", "repeated pair") for r in roles)
                for roles in targets.values()):
@@ -119,7 +143,7 @@ def compare(before, after, extra=()):
             issues.append(f"{key} repeated more often. Check for stuffing.")
         rows.append(dict(term=key, roles=roles, before=a, after=b, lost_from=lost))
     return dict(status="hold" if changes or issues else "editor review required",
-                changed_fields=changes, issues=issues, coverage=rows)
+                changed_fields=changes, issues=issues, coverage=rows, required_exact=exact)
 
 
 def main():
@@ -128,13 +152,16 @@ def main():
     parser.add_argument("after", type=Path, nargs="?")
     parser.add_argument("--csv", type=Path, action="append", default=[])
     parser.add_argument("--single-page", action="store_true")
+    parser.add_argument("--require", nargs=2, action="append", default=[],
+                        metavar=("SECTION", "PHRASE"),
+                        help="Require literal wording in body or faq. Repeat for each approved target.")
     args = parser.parse_args()
     try:
         before = json.loads(args.before.read_text(encoding="utf-8-sig"))
         after = json.loads(args.after.read_text(encoding="utf-8-sig")) if args.after else before
         snapshot(before)
         extra = [item for path in args.csv for item in imports(path, before["url"], args.single_page)]
-        result = compare(before, after, extra)
+        result = compare(before, after, extra, args.require)
         if not args.after:
             result["status"] = "baseline only"
         print(json.dumps(result, indent=2))

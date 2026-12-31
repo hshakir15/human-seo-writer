@@ -3,7 +3,7 @@ name: human-seo-writer
 description: Draft, edit or audit web content from rough notes, a URL or product code. Use for articles, landing pages, ecommerce, calculators, docs and FAQs. Preserves SEO keywords and compares revised pages with optional per-page CSV data. Checks examples, search intent, sources and natural language. Accepts multilingual briefs and writes in English by default.
 license: MIT
 metadata:
-  version: "2.2.0"
+  version: "2.3.0"
 ---
 
 # Human SEO Writer
@@ -41,6 +41,14 @@ Use the table below. Each selected step requires opening its original file and a
 | 9 | [Copy Editing](originals/copy-editing/original.md) | Select the editing mode and use its checklist. Compare the result with the verified evidence, including any new claims. |
 | 10 | [Claude SEO Content](originals/seo-content/original.md) | Check who, how and why, page usefulness, trust and relevant internal links. Identify omissions and claims needing expert review. |
 | 11 | [Superpowers Verification Before Completion](originals/verification-before-completion/original.md) | Recheck the final wording, examples, quotes and unchanged elements. Cite current evidence for any test result. Report anything skipped. |
+
+### Protect wording through every rewrite
+
+For every route, keep a private list per page of the exact query, intended task, region, year, units, important limits and the answer or feature needed. Separate explicit must-keep wording from research suggestions. For a required phrase such as “keyword intention”, keep the exact wording in its agreed section even when it is new. Edit around it. Never replace it with “search intent” without permission. If it would be misleading, flag the conflict and hold the draft. Never force every CSV query into prose.
+
+Save the original and the last accurate draft before humanizing as separate snapshots within the authorized workspace or in memory. After humanizing, copy editing and any external rewrite, compare the final copy against both. Use the same approved `--require` options each time as shown in [KEYWORDS.md](KEYWORDS.md). If a phrase is lost, restore it naturally and recheck. If Python is unavailable, compare manually and state that. Never upload text to another service without permission.
+
+Check meaning separately. Quote the passage answering the query and check its qualifiers. For an interactive task, record the actual steps, inputs, expected and observed result for that query. A control count, nearby words, a linked guide or a generic passing suite cannot prove the feature. Mark unsupported, partial or untested cases honestly. Report skill use only for work actually performed. Never copy old evidence as fresh verification.
 
 Before step 11, repeat step 1 on the final draft. Follow [the comparison guide](KEYWORDS.md). Report protected terms by section, count changes, metadata and link differences and any suspected stuffing. Hold unresolved losses for approval. If the original or metadata is missing, identify what could not be checked. Keep drafts in chat. Never interpret a clean comparison as approval to publish.
 

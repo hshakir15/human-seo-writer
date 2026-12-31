@@ -14,6 +14,19 @@ python3 -B scripts/keywords.py examples/before.json examples/after.json --csv ex
 
 The first command records the original counts. The second deliberately exits with code 1 because “tiles per box” disappeared from the FAQ. The last keeps it once. No files are written. For chat-only work, ask your agent to show the same comparison in its reply.
 
+## Protect new wording during humanization
+
+Use `--require` for wording the owner explicitly wants verbatim. Give the section (`body` or `faq`) and the exact phrase. Compare to the original and the draft immediately before rewriting. Use private snapshots of the same page.
+
+```sh
+python3 -B scripts/keywords.py original.json final.json --require body "keyword intention"
+python3 -B scripts/keywords.py pre-edit.json final.json --require body "keyword intention"
+```
+
+Repeat the option for additional approved phrases. A final comparison exits 1 if even one required phrase is absent, including phrases absent from the original. The report lists literal counts in `required_exact`. Case, spacing and punctuation matter within the phrase. The checker uses word boundaries and compares one line at a time. A baseline alone is informational.
+
+“Check the keyword intention before writing” can become “Start by checking the keyword intention.” Changing it to “Check search intent first” fails the explicit lock. A page that keeps the phrase and gives the wrong answer still fails editorial review.
+
 ## Use your own page
 
 1. Copy [the original example](examples/before.json) into a private folder outside this repository. Supply the exact URL, title, description, canonical, headings, link destinations, visible body and FAQ text. Use an empty string or list only for a field that really is empty. Keep headings out of the body. Put each paragraph on its own line using JSON line breaks (`\n`). Use the optional metadata object for robots directives, social tags and any additional values you want compared.
@@ -37,10 +50,12 @@ Use UTF-8, comma-separated columns and one phrase per cell. English headers igno
 
 | Purpose | Recognized headers |
 | --- | --- |
-| Page identifier | Page, URL, Top pages, Landing page |
+| Page identifier | Page, URL, Top pages, Landing page, Assigned destination URL, Final primary destination, Primary destination, Recommended destination |
 | Query | Top queries, Query, Queries |
-| Chosen targets | Keyword, Primary keyword, Secondary keyword, Long-tail keyword |
+| Chosen targets | Keyword, Original keyword, Primary keyword, Secondary keyword, Long-tail keyword |
 | Research map | Research query (metrics apply only here), Page focus for writing (no separate metrics), Related on-page question |
+
+Use exactly one recognized page column. A relative path must match a relative snapshot URL. Fragments such as `#weekly` stay distinct. For reports with both old and final destinations, use the final destination column and retain the original query for tracing. Supporting guide and evidence URLs are ignored.
 
 Metrics and comparison-only alternatives are ignored. No search volumes are estimated.
 
